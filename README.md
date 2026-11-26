@@ -1,5 +1,5 @@
 # Craigslist Scraper
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=craigslist-scraper-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -12,11 +12,11 @@
 [![](https://dcbadge.vercel.app/api/server/eWsVUJrnG5)](https://discord.com/invite/Pds3gBmKMH)
 
 [<u>Craigslist
-Scraper</u>](https://oxylabs.io/products/scraper-api/web/craigslist) is
+Scraper</u>](https://oxylabs.io/products/scraper-api/web/craigslist?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) is
 a scraping tool that overcomes advanced anti-bot systems and helps you
 gather public data from Craigslist on any scale you need. This guide
 will show you how to scrape Craigslist using Oxylabs’ [<u>Scraper
-API</u>](https://oxylabs.io/products/scraper-api).
+API</u>](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877).
 
 ## How it works
 
@@ -82,7 +82,7 @@ to find more payload parameters and other details.
 Oxylabs Craigslist Scraper API will ease your scraping processes
 significantly. Use it to gather public data, such as jobs, items,
 services, and ads. If you have any questions, feel free to get in touch
-with us via [<u>live chat</u>](https://oxylabs.io/) or
+with us via [<u>live chat</u>](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) or
 [<u>email</u>](mailto:support@oxylabs.io).
 
 Also, check this tutorial on [pypi](https://pypi.org/project/craiglist-scraper-api/)
