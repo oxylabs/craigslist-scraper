@@ -9,7 +9,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-[![](https://dcbadge.vercel.app/api/server/eWsVUJrnG5)](https://discord.com/invite/Pds3gBmKMH)
+[![Discord](https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge)](https://discord.com/invite/Pds3gBmKMH)
 
 [<u>Craigslist
 Scraper</u>](https://oxylabs.io/products/scraper-api/web/craigslist?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) is
