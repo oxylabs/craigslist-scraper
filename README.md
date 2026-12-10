@@ -18,6 +18,26 @@ gather public data from Craigslist on any scale you need. This guide
 will show you how to scrape Craigslist using Oxylabs’ [<u>Scraper
 API</u>](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877).
 
+- [What is the Craigslist Scraper?](#what-is-the-craigslist-scraper)
+- [How it works](#how-it-works)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is the Craigslist Scraper?
+
+Craigslist listings are plain pages, but they are regional, short-lived and quick to challenge
+repeated automated requests — so the difficulty is in collecting them steadily, not in parsing them.
+The Craigslist Scraper is Oxylabs' Web API pointed at those pages: send the listing or search URL
+and get the page back, with proxy selection and retries handled server-side.
+
+Listings disappear, so a collection run is a snapshot. Scheduling matters more here than on a
+catalogue that changes slowly.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) instead.
+
 ## How it works
 
 You can get Craigslist data by sending a request to our API with the
@@ -86,3 +106,58 @@ with us via [<u>live chat</u>](https://oxylabs.io/?utm_source=github&utm_medium=
 [<u>email</u>](mailto:support@oxylabs.io).
 
 Also, check this tutorial on [pypi](https://pypi.org/project/craiglist-scraper-api/)
+
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Classified-ad monitoring | New listings matching a search, by city |
+| Price research | Asking prices for a category over time |
+| Local market analysis | Supply and pricing differences between regions |
+| Vehicle and property data | Structured fields from listing pages |
+| Lead sourcing | Posts matching a saved query, collected on a schedule |
+| Archival snapshots | Listings captured before they expire |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Why do my requests stop working?
+
+Repeated automated requests from one address get challenged. Routing them through the API is what keeps a scheduled job running.
+
+### Can I scrape more than one city?
+
+Yes — each region is its own subdomain, so loop over the regions you need.
+
+### Does it return parsed fields?
+
+The example returns HTML. Parse it yourself, or use the API's parsing where the target supports it.
+
+### How often should I collect?
+
+Often enough that listings do not expire between runs — for most categories, daily.
+
+### Is scraping Craigslist legal?
+
+Public listings are generally collectable, but the site's terms apply and listings can contain personal data. Collect only what you need.
+
+## Learn more
+
+- [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877)
+- [All e-commerce targets](https://oxylabs.io/products/web-api/scrape/targets/craigslist?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
