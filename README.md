@@ -12,11 +12,11 @@
 [![Discord](https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge)](https://discord.com/invite/Pds3gBmKMH)
 
 [<u>Craigslist
-Scraper</u>](https://oxylabs.io/products/scraper-api/web/craigslist?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) is
+Scraper</u>](https://oxylabs.io/products/web-api/scrape/targets/craigslist?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) is
 a scraping tool that overcomes advanced anti-bot systems and helps you
 gather public data from Craigslist on any scale you need. This guide
 will show you how to scrape Craigslist using Oxylabs’ [<u>Scraper
-API</u>](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877).
+API</u>](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877).
 
 - [What is the Craigslist Scraper?](#what-is-the-craigslist-scraper)
 - [How it works](#how-it-works)
@@ -101,9 +101,7 @@ to find more payload parameters and other details.
 
 Oxylabs Craigslist Scraper API will ease your scraping processes
 significantly. Use it to gather public data, such as jobs, items,
-services, and ads. If you have any questions, feel free to get in touch
-with us via [<u>live chat</u>](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=craigslist-scraper&groupid=877) or
-[<u>email</u>](mailto:support@oxylabs.io).
+services, and ads.
 
 Also, check this tutorial on [pypi](https://pypi.org/project/craiglist-scraper-api/)
 
